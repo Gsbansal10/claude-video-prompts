@@ -4,12 +4,12 @@
 Make a short animated cartoon video: a bright, flat, preschool-TV-style story with original animal characters.
 
 === USE THESE (leave any blank and decide it yourself) ===
-TITLE:   [ ]
-LENGTH:  [ ]
-AUDIO:   [ ]   (one service for voices and sound effects; its API key is already set up)
-IMAGES:  [ ]   (blank = draw everything in code)
+SCRIPT OR TOPIC: [ ]   (a one-line idea, or a full script to use as written)
+LENGTH:          [ ]
+AUDIO:           [ ]   (one service for voices and sound effects; its API key is already set up)
+IMAGES:          [ ]   (blank = draw everything in code)
 
-You choose the story, characters (always with a NARRATOR) and voices to fit the title.
+You choose the story, characters (always with a NARRATOR), voices and an on-screen title to fit the topic.
 Output: 1920x1080, 30 fps, MP4.
 
 === 1. SCRIPT ===
