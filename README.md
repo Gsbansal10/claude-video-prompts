@@ -8,6 +8,9 @@ Copy-paste prompts that make complete videos with Claude (Claude Desktop or Clau
 |---|---|
 | [Cute animal cartoon](cute-animal-cartoon/) | A bright, flat, preschool-TV-style story with original animal characters, voices and sound effects |
 | [Faceless channel in one day](faceless-channel-in-one-day/) | 10 faceless YouTube videos in one Claude chat: titles, scripts, ElevenLabs voiceovers, Nano Banana images, final videos with Whisper + FFmpeg |
+| [2D cartoon character sheets](2d-cartoon-character-sheets/) | Free 2D flat cartoon episodes: character sheets in Google Flow, reusable rigs in OpenCode, voices with Kokoro |
+| [Free stock footage](free-stock-footage/) | A Claude Code prompt that finds and trims stock clips per scene, plus a list of free stock, archive and museum sources |
+| [Batch YouTube videos](batch-youtube-videos/) | Plan 10 videos at once and generate all their voiceovers in one go with ElevenLabs |
 
 ## How to use
 
